@@ -1118,15 +1118,15 @@
     "base58prefix": 12,
     "icon": "https://raw.githubusercontent.com/novasamatech/nova-utils/master/icons/chains/gradient/Polymesh.svg",
     "decimals": 6,
-    "liveMetaVersion": 8001030,
+    "liveMetaVersion": 8002010,
     "metadataQr": {
-      "version": 8001030,
+      "version": 8002010,
       "file": {
-        "path": "qr/polymesh_mainnet_metadata_8001030.apng",
+        "path": "qr/polymesh_mainnet_metadata_8002010.apng",
         "signedBy": "Novasama Technologies",
         "source": {
           "type": "Rpc",
-          "block": "0xe7292f0b4a6c0a6bb6036bb3b314fe00d7e23ebe9478cc4033ee82fbfcd107de"
+          "block": "0x1f551b0579fb738cbbbf6e1991f17423a5d9f6ac0baf1132a6ffff85a0d38894"
         }
       }
     },
