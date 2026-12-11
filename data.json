@@ -2079,7 +2079,17 @@
     "icon": "https://raw.githubusercontent.com/novasamatech/nova-utils/master/icons/chains/gradient/peaq.svg",
     "decimals": 18,
     "liveMetaVersion": 115,
-    "metadataQr": null,
+    "metadataQr": {
+      "version": 115,
+      "file": {
+        "path": "qr/polkadot-peaq-node_metadata_115.apng",
+        "signedBy": "Novasama Technologies",
+        "source": {
+          "type": "Rpc",
+          "block": "0xb15b459727a50a25cd82844455fe336e4a2133a85ea3c944a0f90177f5f5b7f3"
+        }
+      }
+    },
     "latestMetadata": "qr/polkadot-peaq-node_metadata_latest.apng",
     "specsQr": {
       "path": "qr/polkadot-peaq-node_specs.png",
