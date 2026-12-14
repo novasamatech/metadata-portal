@@ -728,15 +728,15 @@
     "base58prefix": 0,
     "icon": "https://raw.githubusercontent.com/novasamatech/nova-utils/master/icons/chains/gradient/Hydration.svg",
     "decimals": 12,
-    "liveMetaVersion": 463,
+    "liveMetaVersion": 465,
     "metadataQr": {
-      "version": 463,
+      "version": 465,
       "file": {
-        "path": "qr/polkadot-hydradx_metadata_463.apng",
+        "path": "qr/polkadot-hydradx_metadata_465.apng",
         "signedBy": "Novasama Technologies",
         "source": {
           "type": "Rpc",
-          "block": "0x33e7e19cdff926f6b1d0e483da3a7dc148f126096d190ce391aa94eefa1fbb55"
+          "block": "0xad9278b6b9c914c039457bcea8af0d64511c4f4ecbb6fad56f8b29dbdf88f884"
         }
       }
     },
@@ -2138,15 +2138,15 @@
     "base58prefix": 5589,
     "icon": "https://raw.githubusercontent.com/novasamatech/nova-utils/master/icons/chains/gradient/Jamton.svg",
     "decimals": 18,
-    "liveMetaVersion": 1180250,
+    "liveMetaVersion": 1180260,
     "metadataQr": {
-      "version": 1180250,
+      "version": 1180260,
       "file": {
-        "path": "qr/polkadot-jamton-runtime_metadata_1180250.apng",
+        "path": "qr/polkadot-jamton-runtime_metadata_1180260.apng",
         "signedBy": "Novasama Technologies",
         "source": {
           "type": "Rpc",
-          "block": "0x9350bb9362f9f2042c39ad87f1dca9ad560dfa1d45de64ec863ad4e4408b120e"
+          "block": "0x196608b2c02da1aecdf04fd0e94ee317b6eb68b9f2050dbf876bb6900830c10d"
         }
       }
     },
