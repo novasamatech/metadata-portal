@@ -1838,15 +1838,15 @@
     "base58prefix": 42,
     "icon": "https://raw.githubusercontent.com/novasamatech/nova-utils/master/icons/chains/gradient/Acurast_Canary.svg",
     "decimals": 12,
-    "liveMetaVersion": 66,
+    "liveMetaVersion": 67,
     "metadataQr": {
-      "version": 66,
+      "version": 67,
       "file": {
-        "path": "qr/kusama-acurast-parachain_metadata_66.apng",
+        "path": "qr/kusama-acurast-parachain_metadata_67.apng",
         "signedBy": "Novasama Technologies",
         "source": {
           "type": "Rpc",
-          "block": "0xe42e830352bd330302ffe70f3d58d08f0efd4262a9d8ce46acbae4931870d83d"
+          "block": "0x039801f37e6364ee02f306781be05dba5388726cf56cb4d2912f1532ad7e2974"
         }
       }
     },
@@ -2078,15 +2078,15 @@
     "base58prefix": 42,
     "icon": "https://raw.githubusercontent.com/novasamatech/nova-utils/master/icons/chains/gradient/peaq.svg",
     "decimals": 18,
-    "liveMetaVersion": 115,
+    "liveMetaVersion": 116,
     "metadataQr": {
-      "version": 115,
+      "version": 116,
       "file": {
-        "path": "qr/polkadot-peaq-node_metadata_115.apng",
+        "path": "qr/polkadot-peaq-node_metadata_116.apng",
         "signedBy": "Novasama Technologies",
         "source": {
           "type": "Rpc",
-          "block": "0xb15b459727a50a25cd82844455fe336e4a2133a85ea3c944a0f90177f5f5b7f3"
+          "block": "0x24945e9635b910cfc95a66536a44b4442177dfbd747ad1a0d6d077bfc9d92480"
         }
       }
     },
