@@ -1988,15 +1988,15 @@
     "base58prefix": 42,
     "icon": "https://raw.githubusercontent.com/novasamatech/nova-utils/master/icons/chains/gradient/Creditcoin.svg",
     "decimals": 18,
-    "liveMetaVersion": 152,
+    "liveMetaVersion": 154,
     "metadataQr": {
-      "version": 152,
+      "version": 154,
       "file": {
-        "path": "qr/creditcoin3_metadata_152.apng",
+        "path": "qr/creditcoin3_metadata_154.apng",
         "signedBy": "Novasama Technologies",
         "source": {
           "type": "Rpc",
-          "block": "0xcac30ad2749fe0d23eccc245b38e2cb62050250b42e19fb9fe2a6fb750fb604e"
+          "block": "0x477304434ad97166700c0c6632c19c59482adec43a09bc0b9dd6e95241fb8068"
         }
       }
     },
