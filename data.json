@@ -1448,15 +1448,15 @@
     "base58prefix": 137,
     "icon": "https://raw.githubusercontent.com/novasamatech/nova-utils/master/icons/chains/gradient/Vara.svg",
     "decimals": 12,
-    "liveMetaVersion": 20200,
+    "liveMetaVersion": 20201,
     "metadataQr": {
-      "version": 20200,
+      "version": 20201,
       "file": {
-        "path": "qr/vara_metadata_20200.apng",
+        "path": "qr/vara_metadata_20201.apng",
         "signedBy": "Novasama Technologies",
         "source": {
           "type": "Rpc",
-          "block": "0x984a467a7010670427d8246ac5211f700a3edfd3cbebf78e1e6a8aeef15d2e31"
+          "block": "0x680143a4c5207e054d53ae60c3df7daecebe7653b624dd44aa0306fd72f4a52d"
         }
       }
     },
