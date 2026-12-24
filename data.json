@@ -39,7 +39,17 @@
     "icon": "https://raw.githubusercontent.com/novasamatech/nova-utils/master/icons/chains/gradient/Kusama.svg",
     "decimals": 12,
     "liveMetaVersion": 2008000,
-    "metadataQr": null,
+    "metadataQr": {
+      "version": 2008000,
+      "file": {
+        "path": "qr/kusama_metadata_2008000.apng",
+        "signedBy": "Parity",
+        "source": {
+          "type": "Rpc",
+          "block": "0xf2952ad426b089cb831eb2ea904d84cec5311166a1ec433b7bf878b896f634b2"
+        }
+      }
+    },
     "latestMetadata": "qr/kusama_metadata_latest.apng",
     "specsQr": {
       "path": "qr/kusama_specs.png",
@@ -2128,15 +2138,15 @@
     "base58prefix": 5589,
     "icon": "https://raw.githubusercontent.com/novasamatech/nova-utils/master/icons/chains/gradient/Jamton.svg",
     "decimals": 18,
-    "liveMetaVersion": 1180271,
+    "liveMetaVersion": 1180280,
     "metadataQr": {
-      "version": 1180271,
+      "version": 1180280,
       "file": {
-        "path": "qr/polkadot-jamton-runtime_metadata_1180271.apng",
+        "path": "qr/polkadot-jamton-runtime_metadata_1180280.apng",
         "signedBy": "Novasama Technologies",
         "source": {
           "type": "Rpc",
-          "block": "0x5dc03fa0060400f5cdaaf0c631a320574de007dcff5799fa50f699f4f60d5e88"
+          "block": "0x7c0234e8a846c6bcb7bc3ee864c27bf74d38170b4451832b54508cbc5a559893"
         }
       }
     },
