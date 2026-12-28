@@ -1258,15 +1258,15 @@
     "base58prefix": 42,
     "icon": "https://raw.githubusercontent.com/novasamatech/nova-utils/master/icons/chains/gradient/Bittensor.svg",
     "decimals": 9,
-    "liveMetaVersion": 602,
+    "liveMetaVersion": 603,
     "metadataQr": {
-      "version": 602,
+      "version": 603,
       "file": {
-        "path": "qr/node-subtensor_metadata_602.apng",
+        "path": "qr/node-subtensor_metadata_603.apng",
         "signedBy": "Novasama Technologies",
         "source": {
           "type": "Rpc",
-          "block": "0x3c2045d6510eb8922c6a8dc39696bce0168a6a9aa7cc5b429f0482947a1784dc"
+          "block": "0x3492c3fa0f4ed93c80003d35ad9a44644d988310fe78fa48d1431476b206c5da"
         }
       }
     },
