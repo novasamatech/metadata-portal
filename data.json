@@ -9,7 +9,17 @@
     "icon": "https://raw.githubusercontent.com/novasamatech/nova-utils/master/icons/chains/gradient/Polkadot.svg",
     "decimals": 10,
     "liveMetaVersion": 2008000,
-    "metadataQr": null,
+    "metadataQr": {
+      "version": 2008000,
+      "file": {
+        "path": "qr/polkadot_metadata_2008000.apng",
+        "signedBy": "Parity",
+        "source": {
+          "type": "Rpc",
+          "block": "0x59e8a8ed010b3130076fa61ff6703f47719479e33a17ce7c9e2fa3ce6a60ee8a"
+        }
+      }
+    },
     "latestMetadata": "qr/polkadot_metadata_latest.apng",
     "specsQr": {
       "path": "qr/polkadot_specs.png",
