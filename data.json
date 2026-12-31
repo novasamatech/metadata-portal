@@ -1269,7 +1269,17 @@
     "icon": "https://raw.githubusercontent.com/novasamatech/nova-utils/master/icons/chains/gradient/Bittensor.svg",
     "decimals": 9,
     "liveMetaVersion": 607,
-    "metadataQr": null,
+    "metadataQr": {
+      "version": 607,
+      "file": {
+        "path": "qr/node-subtensor_metadata_607.apng",
+        "signedBy": "Novasama Technologies",
+        "source": {
+          "type": "Rpc",
+          "block": "0x1bc31934caf48d48e65b66ca8f47ca6af36afa100c905a0f9bd25c4cf2b3c10f"
+        }
+      }
+    },
     "latestMetadata": "qr/node-subtensor_metadata_latest.apng",
     "specsQr": {
       "path": "qr/node-subtensor_specs.png",
@@ -1888,15 +1898,15 @@
     "base58prefix": 42,
     "icon": "https://raw.githubusercontent.com/novasamatech/nova-utils/master/icons/chains/gradient/Avail.svg",
     "decimals": 18,
-    "liveMetaVersion": 57,
+    "liveMetaVersion": 58,
     "metadataQr": {
-      "version": 57,
+      "version": 58,
       "file": {
-        "path": "qr/avail_metadata_57.apng",
+        "path": "qr/avail_metadata_58.apng",
         "signedBy": "Novasama Technologies",
         "source": {
           "type": "Rpc",
-          "block": "0x896d87563253ae7001c2e928c491b7e8f357651e87836a655607ca4cc2c21b15"
+          "block": "0x3c3029fc6c45731b617efe642195a78f99395d8b6ef59540116cb5a261a27347"
         }
       }
     },
